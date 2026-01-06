@@ -1,7 +1,8 @@
 ---
 # Kantin Labtek V Microservices Integration
-Aplikasi sistem manajemen kantin kampus berbasis arsitektur Microservices. Aplikasi ini mendemonstrasikan integrasi antara dua layanan backend terpisah (Order & Inventory) dan sebuah Frontend modern berbasis Web.
 ---
+
+- Aplikasi sistem manajemen kantin kampus berbasis arsitektur Microservices. Aplikasi ini mendemonstrasikan integrasi antara dua layanan backend terpisah (Order & Inventory) dan sebuah Frontend modern berbasis Web.
 
 # Fitur Utama
 
