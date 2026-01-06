@@ -116,7 +116,7 @@ Masuk ke folder Order Service
 
 ---
 
-- COMMAND API INVENTORY
+COMMAND API INVENTORY
 
 # Melihat Semua Menu (GET /items)
 
@@ -138,7 +138,7 @@ curl -X PATCH http://localhost:9697/items/3/restock -H "Content-Type: applicatio
 
 curl -X DELETE http://localhost:9697/items/12
 
-- COMMAND API ORDER
+COMMAND API ORDER
 
 # Melihat Riwayat Pesanan (GET /orders) <!-- YANG INI BISA BERJALAN SENDIRI -->
 
