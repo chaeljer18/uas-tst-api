@@ -68,24 +68,24 @@ canteen-system/
 
 ---
 
-# Cara Menjalankan API INVENTORY dan ORDER
+Cara Menjalankan API INVENTORY dan ORDER
 
 ---
 
 1. INSTALL API
    Buka terminal, masuk ke masing-masing folder service dan jalankan perintah install:
 
-# Masuk ke folder Inventory Service
+Masuk ke folder Inventory Service
 
-cd inventory-service
-npm install express cors
-cd ..
+- cd inventory
+- npm install express cors
+- cd ..
 
-# Masuk ke folder Order Service
+Masuk ke folder Order Service
 
-cd order-service
-npm install express axios cors dotenv
-cd ..
+- cd order
+- npm install express axios cors dotenv
+- cd ..
 
 2. RUN API INVENTORY SERVICE
 
@@ -116,9 +116,7 @@ cd ..
 
 ---
 
-```
-COMMAND API INVENTORY
-```
+- COMMAND API INVENTORY
 
 # Melihat Semua Menu (GET /items)
 
@@ -140,9 +138,7 @@ curl -X PATCH http://localhost:9697/items/3/restock -H "Content-Type: applicatio
 
 curl -X DELETE http://localhost:9697/items/12
 
-```
-COMMAND API ORDER
-```
+- COMMAND API ORDER
 
 # Melihat Riwayat Pesanan (GET /orders) <!-- YANG INI BISA BERJALAN SENDIRI -->
 
